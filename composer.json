@@ -21,6 +21,7 @@
 		"oliverklee/oelib": "6.3.1",
 		"oliverklee/onetimeaccount": "7.3.1",
 		"oliverklee/seminars": "dev-main",
+		"oliverklee/seminars-premium": "dev-main",
 		"oliverklee/site-dev": "@dev",
 		"ttn/tea": "^3.1.0",
 		"typo3/cms-adminpanel": "^11.5",

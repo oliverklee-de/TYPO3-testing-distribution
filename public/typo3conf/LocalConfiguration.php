@@ -83,6 +83,9 @@ return [
         'seminars' => [
             'record_user_agent_on_registration' => '1',
         ],
+        'seminars_premium' => [
+            'enableDownloadsWatermark' => '1',
+        ],
         'static_info_tables' => [
             'enableManager' => '0',
         ],
