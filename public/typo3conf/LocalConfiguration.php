@@ -84,6 +84,10 @@ return [
             'record_user_agent_on_registration' => '1',
         ],
         'seminars_premium' => [
+            'collmexCompanyId' => '1',
+            'collmexCustomerId' => '12345',
+            'collmexPassword' => 'password',
+            'collmexUsername' => 'user',
             'enableDownloadsWatermark' => '1',
         ],
         'static_info_tables' => [
