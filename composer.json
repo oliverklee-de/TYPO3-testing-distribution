@@ -65,7 +65,7 @@
 		"seld/jsonlint": "1.12.1",
 		"ssch/typo3-rector": "3.14.3",
 		"ssch/typo3-rector-testing-framework": "3.0.0",
-		"symfony/yaml": "7.4.13",
+		"symfony/yaml": "^7.4",
 		"typo3/coding-standards": "0.9.0",
 		"typo3/testing-framework": "9.6.1"
 	},
